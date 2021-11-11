@@ -26,4 +26,10 @@
 ### The Short URL: 
 * Unique key can be generated either by [62bit encoder- Python Code](https://github.com/AmitVerma-Learn/URLShortner/blob/457b3f751f8471aade03eedede29c9fcf490e28d/Encoder62.py) and can be used along with distributed service of Apache Zookeeper for managing counters for multiple app servers for Scalability and using the same encoding mechanism to generate Short URL.
 * Or by using a scalable Unique Key Generation Service (multiple server) which can store data in a Key-DB with a backup all to maintain availability and removing single point of failure.
-![Scalable Architecture Design](https://github.com/AmitVerma-Learn/URLShortner/blob/c331f52d0c5558d88e17e31e4feec1f565403c17/URLShortner.drawio.png)
+![Scalable Architecture Design](https://github.com/AmitVerma-Learn/URLShortner/blob/25f1b3324dc033ee3434531983c4c99dc14a50eb/URLShortner.drawio.png)
+
+# Option: 2 - Serverless Architecture Design: Assumptions & Solution:
+###Assumptions:
+* We are creating a short URL with 8 Char length.
+* We have a short domain name registered.
+* We will use 100% AWS serverless architecture
