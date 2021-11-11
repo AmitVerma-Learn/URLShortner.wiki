@@ -4,12 +4,17 @@
 * When user hits the shorter link our service should redirect to the original longer URL.
 
 ## Non Functional Requirement:
-* It should be highly scalable & with low latency.
+* It should be highly scalable, with low latency & high availability.
 * The short links shouldn't be predictable.
 
 # Assumptions:
-* We are creating a short URL with 8 Char length
-* 
-# Scalable Architecture Design
+* We are creating a short URL with 8 Char length.
+* We have a short domain name registered.
+* **Traffic**: Lets assume we request for 1 new short URL and the Short URL is used 100 times for redirection --> System is read heavy.
+
+
+
+# Option: 1 - Scalable Architecture Design
+
 ![Scalable Architecture Design](https://github.com/AmitVerma-Learn/URLShortner/blob/457b3f751f8471aade03eedede29c9fcf490e28d/URLShortner.drawio.png)
 ### [62bit encoder- Python Code](https://github.com/AmitVerma-Learn/URLShortner/blob/457b3f751f8471aade03eedede29c9fcf490e28d/Encoder62.py)
