@@ -7,7 +7,6 @@
 * It should be highly scalable & with low latency.
 * The short links shouldn't be predictable.
 
-***
 # Assumptions:
 * 
 # Scalable Architecture Design
