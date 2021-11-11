@@ -1,1 +1,1 @@
-[LinkedIn:](https://www.linkedin.com/in/amit-verma-nj/)
+[LinkedIn:https://www.linkedin.com/in/amit-verma-nj/](https://www.linkedin.com/in/amit-verma-nj/)
