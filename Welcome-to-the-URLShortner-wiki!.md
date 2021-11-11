@@ -43,6 +43,6 @@
 
 ### This Lambda function handles these 3 types of requests:
 
-* requests to render 'URL shortener' web page, i.e. fetch static web content from the Lambda storage and output it (green lines in the architecture scheme),
-* requests to shorten long URLs, i.e. use algorithm to convert long URL into short one, store in DB and include in the web page content (yellow lines in the architecture scheme),
-* requests to redirect users accessing short URL to the original longer URL (orange lines in the architecture scheme).
+* Requests to render 'URL shortener' web page, i.e. fetch static web content from the Lambda storage and output it (green lines in the architecture scheme),
+* Requests to shorten long URLs, i.e. use algorithm to convert long URL into short one, store in DB and include in the web page content (yellow lines in the architecture scheme),
+* Requests to redirect users accessing short URL to the original longer URL (orange lines in the architecture scheme).
