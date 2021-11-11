@@ -8,7 +8,7 @@
 * The short links shouldn't be predictable.
 
 # Option: 1 - Scalable Architecture Design: Assumptions & Solution:
-###Assumptions:
+### Assumptions:
 * We are creating a short URL with 8 Char length.
 * We have a short domain name registered.
 * **Traffic**
@@ -29,7 +29,7 @@
 ![Scalable Architecture Design](https://github.com/AmitVerma-Learn/URLShortner/blob/25f1b3324dc033ee3434531983c4c99dc14a50eb/URLShortner.drawio.png)
 
 # Option: 2 - Serverless Architecture Design: Assumptions & Solution:
-###Assumptions:
+### Assumptions:
 * We are creating a short URL with 8 Char length.
 * We have a short domain name registered.
 * We will use 100% AWS serverless architecture
