@@ -11,3 +11,4 @@
 * 
 # Scalable Architecture Design
 ![Scalable Architecture Design](https://github.com/AmitVerma-Learn/URLShortner/blob/457b3f751f8471aade03eedede29c9fcf490e28d/URLShortner.drawio.png)
+### [62bitencoder written in Python](https://github.com/AmitVerma-Learn/URLShortner/blob/457b3f751f8471aade03eedede29c9fcf490e28d/Encoder62.py)
