@@ -34,9 +34,15 @@
 * We have to register a short domain name.
 * We will use 100% AWS serverless architecture.
 ### We develop a Lambda function that does the URL shortening magic and integrate it with the following 6 Amazon Webservices:  
-* Amazon API Gateway
-* Amazon CloudFront
-* Amazon DynamoDB
-* Amazon Route 53
-* AWS Certificate Manager
-* AWS Identity and Access Management
+* Amazon API Gateway: _To setup a REST API endpoint which internet browser could reach and through which URL shortener and its features can be accessed_
+* Amazon CloudFront: _To configure static content caching and HTTP to HTTPS redirection as REST API endpoints can be reached only using https protocol_
+* Amazon DynamoDB: _To have persistent storage to hold the URL pairs (long URL, short URL)_
+* Amazon Route 53: _To register a short domain name for your URL shortener service_
+* AWS Certificate Manager: _To generate SSL certificates for your CloudFront distribution_
+* AWS Identity and Access Management: _To be able to attach DynamoDB access policy to your Lambda function so that Lambda can do "reads/writes" to your DynamoDB table_ 
+
+### This Lambda function handles these 3 types of requests:
+
+* requests to render 'URL shortener' web page, i.e. fetch static web content from the Lambda storage and output it (green lines in the architecture scheme),
+* requests to shorten long URLs, i.e. use algorithm to convert long URL into short one, store in DB and include in the web page content (yellow lines in the architecture scheme),
+* requests to redirect users accessing short URL to the original longer URL (orange lines in the architecture scheme).
