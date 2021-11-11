@@ -7,7 +7,7 @@
 * It should be highly scalable, with low latency & high availability.
 * The short links shouldn't be predictable.
 
-# Assumptions:
+# Option: 1 - Scalable Architecture Design: Assumptions & Solution:
 * We are creating a short URL with 8 Char length.
 * We have a short domain name registered.
 * **Traffic**
@@ -20,10 +20,6 @@
 * **Cache**
   1. We want to cache some of the popular URLs that are frequently accessed and if we follow the 80–20 rule, meaning we keep a 20% request from the cache.
   2. Since we have 20K redirection requests/second, we will be getting _20K * 60 seconds* 60 minutes * 24 hours = ~1.7 billion per day. If we plan to cache 20% of these requests, we will need _0.2 * 1.7 billion * 100 bytes = ~34GB of memory._ 
-
-
-
-# Option: 1 - Scalable Architecture Design
 
 ![Scalable Architecture Design](https://github.com/AmitVerma-Learn/URLShortner/blob/3c20fefcc9a3f54328e75cb32a018150b03ce43d/URLShortner.drawio.png)
 ### [62bit encoder- Python Code](https://github.com/AmitVerma-Learn/URLShortner/blob/457b3f751f8471aade03eedede29c9fcf490e28d/Encoder62.py)
