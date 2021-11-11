@@ -11,7 +11,7 @@
 * We are creating a short URL with 8 Char length.
 * We have a short domain name registered.
 * **Traffic**
-  1. Lets assume we request for 1 new short URL and the Short URL is used 100 times for redirection --> System is read heavy.
+  1. Lets assume we request for 1 new short URL and the Short URL is used 100 times for redirection , so the ratio between write and read would be 1:100--> System is read heavy.
   2. 
 
 
