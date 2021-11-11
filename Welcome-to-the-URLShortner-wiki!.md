@@ -8,6 +8,7 @@
 * The short links shouldn't be predictable.
 
 # Option: 1 - Scalable Architecture Design: Assumptions & Solution:
+###Assumptions:
 * We are creating a short URL with 8 Char length.
 * We have a short domain name registered.
 * **Traffic**
@@ -21,6 +22,8 @@
   1. We want to cache some of the popular URLs that are frequently accessed and if we follow the 80–20 rule, meaning we keep a 20% request from the cache.
   2. Since we have 20K redirection requests/second, we will be getting _20K * 60 seconds* 60 minutes * 24 hours = ~1.7 billion per day. If we plan to cache 20% of these requests, we will need _0.2 * 1.7 billion * 100 bytes = ~34GB of memory._ 
 
-### So we can use a NOSQL DB like DynamoDB which would be easier to scale as each URL data is independent of each other and we can store billions of records.
-### The Unique key can be generated either by [62bit encoder- Python Code](https://github.com/AmitVerma-Learn/URLShortner/blob/457b3f751f8471aade03eedede29c9fcf490e28d/Encoder62.py)
+### Database: So we can use a NOSQL DB like DynamoDB which would be easier to scale as each URL data is independent of each other and we can store billions of records.
+### The Short URL: 
+* Unique key can be generated either by [62bit encoder- Python Code](https://github.com/AmitVerma-Learn/URLShortner/blob/457b3f751f8471aade03eedede29c9fcf490e28d/Encoder62.py) and can be used along with distributed service of Apache Zookeeper for managing counters for multiple app servers for Scalability and using the same encoding mechanism to generate Short URL.
+* Or by using a scalable Unique Key Generation Service (multiple server) which can store data in a Key-DB with a backup all to maintain availability and removing single point of failure.
 ![Scalable Architecture Design](https://github.com/AmitVerma-Learn/URLShortner/blob/3c20fefcc9a3f54328e75cb32a018150b03ce43d/URLShortner.drawio.png)
