@@ -14,4 +14,4 @@ Welcome to the URLShortner wiki!
 # Assumptions:
 * 
 
-# [Scalable Architecture Design](![Scalable Architecture Design](https://github.com/AmitVerma-Learn/URLShortner/blob/457b3f751f8471aade03eedede29c9fcf490e28d/URLShortner.drawio.png))
+![Scalable Architecture Design](https://github.com/AmitVerma-Learn/URLShortner/blob/457b3f751f8471aade03eedede29c9fcf490e28d/URLShortner.drawio.png)
