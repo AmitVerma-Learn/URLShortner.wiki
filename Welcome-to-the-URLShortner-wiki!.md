@@ -10,7 +10,9 @@
 # Assumptions:
 * We are creating a short URL with 8 Char length.
 * We have a short domain name registered.
-* **Traffic**: Lets assume we request for 1 new short URL and the Short URL is used 100 times for redirection --> System is read heavy.
+* **Traffic**
+  1. Lets assume we request for 1 new short URL and the Short URL is used 100 times for redirection --> System is read heavy.
+  2. 
 
 
 
