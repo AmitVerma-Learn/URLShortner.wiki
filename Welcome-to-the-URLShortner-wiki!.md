@@ -54,4 +54,4 @@
 * We take the current number of "milliseconds that elapsed since 1st January 1970 till this moment of Lambda function execution" and convert it into a radix-36 representation. This results in having only 8 characters.
 * If exactly the same long URL was shortened in the past, we won't generate a brand new short URL representation of it, but rather provide the user with the already existing short URL by checking in the DynamoDB.
 
-![Serverless Architecture Scheme](https://github.com/AmitVerma-Learn/URLShortner/blob/b58ea6c14499cfc9cd3d3669c46bd2905949a717/Serverlesss%20Architecture%20Scheme.drawio.png)
+![Serverless Architecture Scheme](https://github.com/AmitVerma-Learn/URLShortner/blob/046f838a02b345c6773bbdd3192a6cfd054220fe/Serverlesss%20Architecture%20Scheme.drawio.png)
