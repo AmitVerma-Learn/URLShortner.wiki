@@ -17,10 +17,10 @@
 * **Storage**
   1. So lets assume the system stores all the URL shortening request and their shortened link for 5 years. As we expect to have 500M new URLs every month, the total number of objects we expect to store will be _500 M * (5 * 12) months = 30 B._
   2. Now let’s assume that each stored object will be approximately 100 bytes. We will need total storage of _30 billion * 100 bytes = 3 TB._
-### So we can use a NOSQL DB like DynamoDB which would be easier to scale as each URL data is independent of each other and we can store billions of records.
 * **Cache**
   1. We want to cache some of the popular URLs that are frequently accessed and if we follow the 80–20 rule, meaning we keep a 20% request from the cache.
   2. Since we have 20K redirection requests/second, we will be getting _20K * 60 seconds* 60 minutes * 24 hours = ~1.7 billion per day. If we plan to cache 20% of these requests, we will need _0.2 * 1.7 billion * 100 bytes = ~34GB of memory._ 
 
+### So we can use a NOSQL DB like DynamoDB which would be easier to scale as each URL data is independent of each other and we can store billions of records.
+### The Unique key can be generated either by [62bit encoder- Python Code](https://github.com/AmitVerma-Learn/URLShortner/blob/457b3f751f8471aade03eedede29c9fcf490e28d/Encoder62.py)
 ![Scalable Architecture Design](https://github.com/AmitVerma-Learn/URLShortner/blob/3c20fefcc9a3f54328e75cb32a018150b03ce43d/URLShortner.drawio.png)
-### [62bit encoder- Python Code](https://github.com/AmitVerma-Learn/URLShortner/blob/457b3f751f8471aade03eedede29c9fcf490e28d/Encoder62.py)
