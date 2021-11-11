@@ -1,4 +1,4 @@
-Welcome to the URLShortner wiki!
+
 ***
 
 # Requirement : Technical design for a URL Shorten
