@@ -1,6 +1,3 @@
-
-***
-
 # Requirement : Technical design for a URL Shorten
 ## Functional Requirement:
 * User should input a long URL and service should generate a shorter URL. _We are not considering custom short links by users in this solution._
