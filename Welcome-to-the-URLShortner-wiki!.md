@@ -43,9 +43,14 @@
 
 ### This Lambda function handles these 3 types of requests:
 
-* Requests to render 'URL shortener' web page, i.e. fetch static web content from the Lambda storage and output it (green lines in the architecture scheme),
-* Requests to shorten long URLs, i.e. use algorithm to convert long URL into short one, store in DB and include in the web page content (yellow lines in the architecture scheme),
+* Requests to render 'URL shortener' web page, i.e. fetch static web content from the Lambda storage and output it (green lines in the architecture scheme)
+* Requests to shorten long URLs, i.e. use algorithm (8 Character Random Generator) to convert long URL into short one, store in DB and include in the web page content (yellow lines in the architecture scheme)
 * Requests to redirect users accessing short URL to the original longer URL (orange lines in the architecture scheme).
+  1. In case there is a match between the short URL user requested to visit and the short URL located in the Amazon DynamoDB table, Lambda function issues HTTP status code 301 (Moved permanently) and by using the Location field in the HTTP response header redirects user to the target (long) URL,
+  2. In case there is no match, HTTP status code 404 (Not Found) is issued.  
+
 ### 8 Character Random Generator: 
 * Algorithm that generates the path part of the short URL is the following: [RandomGenerator - JavaScript](https://github.com/AmitVerma-Learn/URLShortner/blob/510da7c0f6197e1bf2530ac6e28fe29d678e2861/generator.js).
 * We take the current number of "milliseconds that elapsed since 1st January 1970 till this moment of Lambda function execution" and convert it into a radix-36 representation. This results in having only 8 characters.
+* If exactly the same long URL was shortened in the past, we won't generate a brand new short URL representation of it, but rather provide the user with the already existing short URL by checking in the DynamoDB.
+
