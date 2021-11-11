@@ -28,8 +28,15 @@
 * Or by using a scalable Unique Key Generation Service (multiple server) which can store data in a Key-DB with a backup all to maintain availability and removing single point of failure.
 ![Scalable Architecture Design](https://github.com/AmitVerma-Learn/URLShortner/blob/25f1b3324dc033ee3434531983c4c99dc14a50eb/URLShortner.drawio.png)
 
-# Option: 2 - Serverless Architecture Design: Assumptions & Solution:
+# Option: 2 - AWS Serverless Architecture Design: Assumptions & Solution:
 ### Assumptions:
 * We are creating a short URL with 8 Char length.
-* We have a short domain name registered.
-* We will use 100% AWS serverless architecture
+* We have to register a short domain name.
+* We will use 100% AWS serverless architecture.
+### We develop a Lambda function that does the URL shortening magic and integrate it with the following 6 Amazon Webservices:  
+* Amazon API Gateway
+* Amazon CloudFront
+* Amazon DynamoDB
+* Amazon Route 53
+* AWS Certificate Manager
+* AWS Identity and Access Management
