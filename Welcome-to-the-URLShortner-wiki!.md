@@ -14,6 +14,8 @@
   1. Lets assume we request for 1 new short URL and the Short URL is used 100 times for redirection , so the ratio between write and read would be 1:100 --> System is read heavy.
   2. So lets say we have 200 short URL create requests per second a month: So for a month we have : _30 days * 24 hours *3600 Sec *200 = ~500M requests_
   3. So with ~500M short URL request we will have _500M*100 = 50 Billion redirection request_
+* **Storage**
+  1. 
 
 
 
