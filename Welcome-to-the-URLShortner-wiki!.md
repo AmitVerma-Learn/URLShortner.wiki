@@ -21,5 +21,5 @@
 
 # Option: 1 - Scalable Architecture Design
 
-![Scalable Architecture Design](https://github.com/AmitVerma-Learn/URLShortner/blob/457b3f751f8471aade03eedede29c9fcf490e28d/URLShortner.drawio.png)
+![Scalable Architecture Design](https://github.com/AmitVerma-Learn/URLShortner/blob/70ed53aff051f221ada9f50fe9a50c659b224f4d/URLShortner.drawio.png)
 ### [62bit encoder- Python Code](https://github.com/AmitVerma-Learn/URLShortner/blob/457b3f751f8471aade03eedede29c9fcf490e28d/Encoder62.py)
